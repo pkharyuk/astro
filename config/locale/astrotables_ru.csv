@@ -1,0 +1,43 @@
+MAIN_ID,Глав.ID
+NAME ,Назв. 
+Date,Дата
+Time,Время
+Code,Код
+Name,Название
+Flux(V),Flux (V)
+Distance,Расстояние
+LON_(decim.),LON (десят.)
+LAT_(decim.),LAT (десят.)
+Sun_LON_(decim.),Солн.LON (десят.)
+Sun_LAT_(decim.),Солн.LAT (десят.)
+RA_(decim.),RA (десят.)
+DEC_(decim.),DEC (десят.)
+Sun_RA_(decim.),Солн.RA (десят.)
+Sun_DEC_(decim.),Солн.DEC (десят.)
+LON,LON
+LAT,LAT
+Sun_LON,Солн.LON
+Sun_LAT,Солн.LAT
+RA,RA
+DEC,DEC
+Sun_RA,Солн.RA
+Sun_DEC,Солн.DEC
+Jan,янв.
+Feb,фев.
+Mar,март
+Apr,апр.
+May,май
+Jun,июнь
+Jul,июль
+Aug,авг.
+Sep,сен.
+Oct,окт.
+Nov,нояб.
+Dec,дек.
+LON_mean_ecliptic,LON (ср.эклипт.)
+LAT_mean_ecliptic,LAT (ср.эклипт.)
+LON_mean_ecliptic_(decim.),LON (ср.эклипт., десят.)
+LAT_mean_ecliptic_(decim.),LAT (ср.эклипт., десят.)
+equatorial,Экваториальная
+true_ecliptic,Ист.эклиптическая
+Object,Объект

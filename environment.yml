@@ -1,0 +1,25 @@
+name: astro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  #- astropy=7.2
+  - pyqt=5.15
+  - numpy=1.26
+  - scipy=1.14.1
+  - matplotlib=3.10
+  - scikit-learn=1.8
+  - seaborn=0.12.2
+  - h5py=3.11
+  - jupyterlab
+  - jupyterlab_widgets
+  #- mkl-service
+  #- blas=*=*mkl
+  - pip
+  - pip:
+     - pyephem
+     - jplephem
+     - xlwt
+     - xlrd
+     - xlutils
+

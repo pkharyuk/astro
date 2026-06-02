@@ -1,0 +1,30 @@
+MAIN_ID,Main ID
+NAME ,Name 
+Date,Date
+Time,Time
+Code,Code
+Name,Name
+Flux(V),Flux (V)
+Distance,Distance
+LON_(decim.),LON (decim.)
+LAT_(decim.),LAT (decim.)
+Sun_LON_(decim.),Sun LON (decim.)
+Sun_LAT_(decim.),Sun LAT (decim.)
+RA_d_(decim.),RA (decim.)
+DEC_d_(decim.),DEC (decim.)
+Sun_RA_d_(decim.),Sun RA (decim.)
+Sun_DEC_d_(decim.),Sun DEC (decim.)
+LON,LON
+LAT,LAT
+Sun_LON,Sun LON
+Sun_LAT,Sun LAT
+RA,RA
+DEC,DEC
+Sun_RA,Sun RA
+Sun_DEC,Sun DEC
+LON_mean_ecliptic,LON (mean ecliptic)
+LAT_mean_ecliptic,LAT (mean ecliptic)
+LON_mean_ecliptic_(decim.),LON (mean ecliptic, decim.)
+LAT_mean_ecliptic_(decim.),LAT (mean ecliptic, decim.)
+equatorial,Equatorial
+true_ecliptic,True ecliptic
